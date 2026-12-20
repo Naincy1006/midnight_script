@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitFind</title>
+    <link rel="stylesheet" href="style.css"></link>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>GitFind</h1>
+    <p>Lost in the world of a million github profiles? <br>
+    Track down any, in seconds.</p>
+    <br>
+    <div class="search-container">
+    <input type="text" id="username-btn" placeholder="Enter Username">
+    <button id="search-btn">
+        INITIATE SCAN
+    </button>
+    </div>
+    <p id="heroLine" class="hero-line">AWAITING USER INPUT...</p>
+
+<section id="profile-card" class="profile-card is-hidden" aria-live="polite">
+  <div class="profile-header">
+    <div class="profile-picture">
+      <img id="pfp" src="" alt="GitHub pfp" />
+    </div>
+
+    <div class="profile-desc">
+      <div class="name-row">
+        <h2 id="display-name">OCTOCAT_01</h2>
+        <span id="username" class="username"></span>
+      </div>
+      <p id="bio" class="bio">Scanning biodata...</p>
+      <div class="meta-row">
+        <span id="location">LOCATION UNKNOWN</span>
+        <span id="company">ORG: NONE</span>
+      </div>
+    </div>
+
+    <a id="github-link" class="profile-link" href="#" target="_blank" rel="noopener noreferrer">
+      VISIT_PROFILE
+    </a>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stats-box">
+      <span class="stat-label">REPOS</span>
+      <span id="stat-repos" class="stat-value">0</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-label">FOLLOWERS</span>
+      <span id="stat-followers" class="stat-value">0</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-label">FOLLOWING</span>
+      <span id="stat-following" class="stat-value">0</span>
+    </div>
+  </div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>
